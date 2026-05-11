@@ -33,17 +33,6 @@ sprout/
 │       ├── include/
 │       ├── lib/
 │       └── test/
-├── raspberrypi/
-│   └── v1/
-│       ├── README.md
-│       ├── src/
-│       │   └── main.py
-│       ├── requirements.txt
-│       └── config/
-├── hardware/
-│   ├── drum/
-│   ├── mist-unit/
-│   └── wiring/
 └── docs/
     ├── recipes/
     ├── test-logs/
