@@ -1,0 +1,37 @@
+{
+  "folders": [
+    { "name": "🌱 mebuki (root)", "path": "." },
+    { "name": "⚡ ESP32", "path": "esp32/v1" },
+    { "name": "📄 Docs", "path": "docs" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+
+    // ESP32 / C++
+    "C_Cpp.default.compilerPath": "${env:HOME}/.platformio/packages/toolchain-xtensa-esp32/bin/xtensa-esp32-elf-gcc",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.default.cppStandard": "c++17",
+
+    // 不要なファイルを非表示
+    "files.exclude": {
+      "**/.pio": true
+    },
+
+    // Claude Code連携
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.defaultProfile.osx": "zsh"
+  },
+  "extensions": {
+    "recommendations": [
+      "platformio.platformio-ide",
+      "ms-vscode.cpptools",
+      "mhutchie.git-graph",
+      "eamodio.gitlens",
+      "streetsidesoftware.code-spell-checker",
+      "davidanson.vscode-markdownlint"
+    ]
+  }
+}

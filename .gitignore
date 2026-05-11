@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Secrets
+esp32/v1/include/secrets.h
